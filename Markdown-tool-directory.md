@@ -2,7 +2,7 @@ The [Markdown tool directory](https://www.markdownguide.org/tools/) is a list of
 
 ## Ethics statement
 
-Creating and curating this list has been a labor of love. I don't accept compensation or gifts in exchange for adding applications to this directory. I'm not affiliated with any of the developers of these applications. When necessary, I purchase licenses and subscriptions for these applications. Of course, *The Markdown Guide* is an open source project and I welcome pull requests from developers who submit information about their applications.
+Creating and curating this list has been a labor of love. I don't accept compensation or gifts in exchange for adding applications to this directory. I'm not affiliated with any of the developers of these applications. When necessary, I purchase licenses and subscriptions for these applications. Of course, *The Markdown Guide* is an open source project and I welcome pull requests from readers. Developers are welcome to submit information about their applications.
 
 ## List of tools that (may) need to be documented
 
