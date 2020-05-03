@@ -37,7 +37,6 @@ The Markdown tool directory is a work in progress. I've compiled a list of some 
 - StackEdit chrome extension [StackEdit Markdown Extension - Chrome Web Store](https://chrome.google.com/webstore/detail/stackedit-markdown-extens/ajehldoplanpchfokmeempkekhnhmoha)
 - Sublime Text
 - Textmate
-- Byword [Byword - Markdown text editor app for Mac, iPhone and iPad.](https://bywordapp.com)
 - [GitHub - bast/cicero: Serving presentation slides written in Markdown.](https://github.com/bast/cicero)
 - Drupal?
 - 1Password 
