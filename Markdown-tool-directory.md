@@ -47,7 +47,7 @@ The Markdown tool directory is a work in progress. I've compiled a list of some 
 - Basecamp?
 - Atom
 - VS Code [Markdown editing with Visual Studio Code](https://code.visualstudio.com/Docs/languages/markdown)
-- Stackoverflow
+- Stackoverflow (6/4/20 - they're switching to CommonMark https://meta.stackexchange.com/questions/348746/were-switching-to-commonmark)
 - GitHub
 	- [GitHub Protips: Tips, tricks, hacks, and secrets from Lee Reilly - The GitHub Blog](https://github.blog/2020-04-09-github-protips-tips-tricks-hacks-and-secrets-from-lee-reilly/#6-must-have-markdown-formatting-tips)
 - GitLab
