@@ -9,7 +9,6 @@ Creating and curating this list has been a labor of love. I don't accept compens
 The Markdown tool directory is a work in progress. I've compiled a list of some applications that I think might need to be documented. This is not a comprehensive list! Feel free to add other tools.
 
 - pandoc
-- https://collectednotes.com
 - nvALT: https://brettterpstra.com/projects/nvalt/
 - nvUltra (replacement to nvALT): https://nvultra.com/
 - Taskade - https://www.taskade.com/
