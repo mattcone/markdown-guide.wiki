@@ -23,7 +23,6 @@ The Markdown tool directory is a work in progress. I've compiled a list of some 
 - sourcehut - https://sourcehut.org
 - https://document360.io
 - Tools listed on [GitHub - BubuAnabelas/awesome-markdown: Delightful Markdown stuff.](https://github.com/BubuAnabelas/awesome-markdown)
-- [Outline - Team wiki & knowledge base](https://www.getoutline.com)
 - [Turtl: The secure, collaborative notebook | Turtl](https://turtlapp.com/)
 - [GitHub - retext-project/retext: ReText: Simple but powerful editor for Markdown and reStructuredText](https://github.com/retext-project/retext)
 - Drafts [‎Drafts on the App Store](https://apps.apple.com/us/app/drafts-5-capture-act/id1236254471?ign-mpt=uo%3D4)
