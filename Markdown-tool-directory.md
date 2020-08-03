@@ -52,6 +52,7 @@ The Markdown tool directory is a work in progress. I've compiled a list of some 
 - GitLab
 - Jetbrains apps
 - Microsoft Word?
+  - http://www.writage.com
 - Sharepoint
 - Saleforce?
 - Commento [Commento: A fast, privacy-focused commenting platform](https://commento.io)
