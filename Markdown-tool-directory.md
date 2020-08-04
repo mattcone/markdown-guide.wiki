@@ -31,7 +31,6 @@ The Markdown tool directory is a work in progress. I've compiled a list of some 
 - [WriteFreely](https://writefreely.org/)
 - Wordpress [Markdown quick reference cheat sheet — Support — WordPress.com](https://en.support.wordpress.com/markdown-quick-reference/)
 - Jetpack [Why Bloggers Should Use the Markdown Online Editor](https://jetpack.com/2018/12/15/why-bloggers-should-use-the-markdown-online-editor/?ref=quuu)
-- [Inkdrop](https://blog.inkdrop.info/introducing-inkdrop-4-9d0c63de16d2)
 - Jupyter
 - StackEdit chrome extension [StackEdit Markdown Extension - Chrome Web Store](https://chrome.google.com/webstore/detail/stackedit-markdown-extens/ajehldoplanpchfokmeempkekhnhmoha)
 - Sublime Text
