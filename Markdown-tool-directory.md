@@ -64,7 +64,7 @@ The Markdown tool directory is a work in progress. I've compiled a list of some 
 - Dropbox paper? I think there is an export to Markdown option.
 - [Code snippet organizer for pros | Cacher](https://www.cacher.io/)
 - [Mochi — Forget forgetting.](https://mochi.cards)
-- [Obsidian knowledgebase](https://obsidian.md/)
+- [Foam](https://foambubble.github.io/foam/)
 
 ## How to test an application
 
