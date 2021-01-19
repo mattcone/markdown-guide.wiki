@@ -65,6 +65,7 @@ The Markdown tool directory is a work in progress. I've compiled a list of some 
 - [Code snippet organizer for pros | Cacher](https://www.cacher.io/)
 - [Mochi — Forget forgetting.](https://mochi.cards)
 - [Foam](https://foambubble.github.io/foam/)
+- [novelWriter](https://novelwriter.io)
 
 ## How to test an application
 
