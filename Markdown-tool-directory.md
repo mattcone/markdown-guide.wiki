@@ -29,7 +29,6 @@ The Markdown tool directory is a work in progress. I've compiled a list of some 
 - [GitHub - retext-project/retext: ReText: Simple but powerful editor for Markdown and reStructuredText](https://github.com/retext-project/retext)
 - Drafts [‎Drafts on the App Store](https://apps.apple.com/us/app/drafts-5-capture-act/id1236254471?ign-mpt=uo%3D4)
 - “Jupyter Markdown” [Markdown Cells — Jupyter Notebook 6.0.1 documentation](https://jupyter-notebook.readthedocs.io/en/stable/examples/Notebook/Working%20With%20Markdown%20Cells.html)
-- Discord
 - [WriteFreely](https://writefreely.org/)
 - Wordpress [Markdown quick reference cheat sheet — Support — WordPress.com](https://en.support.wordpress.com/markdown-quick-reference/)
 - Jetpack [Why Bloggers Should Use the Markdown Online Editor](https://jetpack.com/2018/12/15/why-bloggers-should-use-the-markdown-online-editor/?ref=quuu)
@@ -66,6 +65,7 @@ The Markdown tool directory is a work in progress. I've compiled a list of some 
 - [Mochi — Forget forgetting.](https://mochi.cards)
 - [Foam](https://foambubble.github.io/foam/)
 - [novelWriter](https://novelwriter.io)
+- [Microsoft Teams](https://www.microsoft.com/en-us/microsoft-teams/group-chat-software)
 
 ## How to test an application
 
