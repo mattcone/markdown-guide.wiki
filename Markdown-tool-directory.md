@@ -27,6 +27,8 @@ The Markdown tool directory is a work in progress. I've compiled a list of some 
 - Tools listed on [GitHub - BubuAnabelas/awesome-markdown: Delightful Markdown stuff.](https://github.com/BubuAnabelas/awesome-markdown)
 - [Turtl: The secure, collaborative notebook | Turtl](https://turtlapp.com/)
 - [GitHub - retext-project/retext: ReText: Simple but powerful editor for Markdown and reStructuredText](https://github.com/retext-project/retext)
+- [Pleroma](https://pleroma.social/)
+- [Discourse](https://www.discourse.org/)
 - Drafts [‎Drafts on the App Store](https://apps.apple.com/us/app/drafts-5-capture-act/id1236254471?ign-mpt=uo%3D4)
 - “Jupyter Markdown” [Markdown Cells — Jupyter Notebook 6.0.1 documentation](https://jupyter-notebook.readthedocs.io/en/stable/examples/Notebook/Working%20With%20Markdown%20Cells.html)
 - [WriteFreely](https://writefreely.org/)
