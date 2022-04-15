@@ -8,6 +8,7 @@ Creating and curating this list has been a labor of love. I don't accept compens
 
 The Markdown tool directory is a work in progress. I've compiled a list of some applications that I think might need to be documented. This is not a comprehensive list! Feel free to add other tools.
 
+- [MarkdownPad 2](http://www.markdownpad.com)
 - pandoc
 - [Evernote](https://help.evernote.com/hc/en-us/articles/360001758468)
 - [TeXMe](https://github.com/susam/texme)
